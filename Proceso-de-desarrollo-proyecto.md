@@ -1,4 +1,4 @@
-Proyecto final de la clase de Computacion Visual Interactiva. Este proyecto se realizo utilizando opengl con golang. Se busco crear una escena de una casa vieja que se va detereorando con paso del tiempo. La casa, silla, oso y pala son modelos cargados con la libreria de modelos assimp y su respectivo wrapper para golang (Fork de Adi146).
+Proyecto final de la clase de Computacion Visual Interactiva. Este proyecto se realizo utilizando opengl con golang. Se busco crear una escena de una casa vieja que se va detereorando con paso del tiempo. La casa, silla y oso son modelos cargados con la libreria de modelos assimp y su respectivo wrapper para golang (Fork de Adi146).
 
 En este proyecto se trabajo bajo un modo de cooperacion continua atravez de una plataforma virtual de llamadas.
 
