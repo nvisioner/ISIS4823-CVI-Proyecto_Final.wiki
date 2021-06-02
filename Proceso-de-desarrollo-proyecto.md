@@ -102,7 +102,7 @@ vec4 noise(vec2 tex_coords, float u_Scale, float u_S_factor, float u_T_factor) {
 ...
 ```
 Para generar el efecto de envejecimiento con madera seca, se utiliza la funcion ya mencionada de ruido junto a la funcion mix al escribir el color en el fragment shader para crear el color del efecto.
-```
+``` GLSL
 FragColor =  mix(texture(texture_diffuse1, TexCoord) , noise(TexCoord,scale,0,0)*vec4(0.52, 0.69, 0.43, 1.0), w*0.3) * vec4(result, 1.0);
 ```
 Este efecto se basa en el tiempo transcurrido que se envia como uniform location desde cpu
