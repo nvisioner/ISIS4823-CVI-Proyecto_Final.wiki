@@ -3,6 +3,11 @@ Proyecto final de la clase de Computacion Visual Interactiva. Este proyecto se r
 En este proyecto se trabajo bajo un modo de cooperacion continua atravez de una plataforma virtual de llamadas.
 
 ## Carga de modelos
+
+![Modelos 1](https://cdn.discordapp.com/attachments/509034068713668608/849467592325595186/unknown.png)
+![Modelo 2](https://media.discordapp.net/attachments/509034068713668608/849467751776649276/unknown.png?width=1152&height=676)
+
+
 Para cargar modelos se utiliza el wraper para golang de assimp. assimp es una libreria que se encarga de cargar de manera uniforme distintos formatos de modelos como obj, 3ds y fbx, entre otros. De esta manera se extrae la informacion necesaria para generar un objeto en gpu, se hace bind de los buffers de los distintos meshes para dibujar, las respectivas texturas, el normal mapping. Un mesh equivale a cualquier apartado de un modelo que se cargue como un "Submodelo".
 
 Para optimizar el cargado de los modelos. la primera vez que se carga un modelo, se lo exporta en formato .gob asi la siguiente vez se carga la informacion de este formato binario.
@@ -10,6 +15,8 @@ Para optimizar el cargado de los modelos. la primera vez que se carga un modelo,
 Adicionalmente Assimp se encarga de generar los sub espacios tangenciales para el efecto de bump mapping con las luces de phong.
 
 Para esto se crea un shader el cual se encarga de manejar todo lo que es el tratamiento de las multiples luces, ademas de calcular la matriz de tangentes y normales para posicionar de manera correcto los colores con el bump mapping
+
+
 
 ```GLSL
 ...
@@ -106,3 +113,5 @@ Para generar el efecto de envejecimiento con madera seca, se utiliza la funcion 
 FragColor =  mix(texture(texture_diffuse1, TexCoord) , noise(TexCoord,scale,0,0)*vec4(0.52, 0.69, 0.43, 1.0), w*0.3) * vec4(result, 1.0);
 ```
 Este efecto se basa en el tiempo transcurrido que se envia como uniform location desde cpu
+
+![Cambio procedural en textura](https://media.discordapp.net/attachments/509034068713668608/849467987139493918/unknown.png?width=1152&height=676)
