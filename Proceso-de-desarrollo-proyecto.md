@@ -34,6 +34,8 @@ uniform PointLight pointLights[NR_POINT_LIGHTS];
 ```
 
 ## Animacion de textura/envejecimiento
+![Cambio procedural en textura](https://media.discordapp.net/attachments/509034068713668608/849467987139493918/unknown.png?width=1152&height=676)
+![Texturas 2](https://media.discordapp.net/attachments/509034068713668608/849468083064406046/unknown.png?width=1152&height=676)
 Se utiliza una funcion de ruido que genera un mapa de ruido en escalas de grises. Se define el tiempo que durara hasta envejecer de la misma forma en la que se hizo animaciones con tiempo en una etapa aterior del curso solo que esta vez aplicandolo con el fragment shader.
 
 ```GLSL
@@ -115,5 +117,3 @@ FragColor =  mix(texture(texture_diffuse1, TexCoord) , noise(TexCoord,scale,0,0)
 ```
 Este efecto se basa en el tiempo transcurrido que se envia como uniform location desde cpu
 
-![Cambio procedural en textura](https://media.discordapp.net/attachments/509034068713668608/849467987139493918/unknown.png?width=1152&height=676)
-![Texturas 2](https://media.discordapp.net/attachments/509034068713668608/849468083064406046/unknown.png?width=1152&height=676)
