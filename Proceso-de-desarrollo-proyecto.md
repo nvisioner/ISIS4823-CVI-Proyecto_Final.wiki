@@ -34,7 +34,8 @@ uniform PointLight pointLights[NR_POINT_LIGHTS];
 ```
 
 ## Animacion de textura/envejecimiento
-Se utiliza una funcion de ruido que genera un mapa de ruido en escalas de grises
+Se utiliza una funcion de ruido que genera un mapa de ruido en escalas de grises. Se define el tiempo que durara hasta envejecer de la misma forma en la que se hizo animaciones con tiempo en una etapa aterior del curso solo que esta vez aplicandolo con el fragment shader.
+
 ```GLSL
 ...
 precision mediump int;
